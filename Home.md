@@ -1,7 +1,8 @@
 
 <h2>Conexión puente a BD</h2>
 MySQL y RockMongo mediante conexión puente
-sudo ssh -N -L 8888:127.0.0.1:80 -i ~/.ssh/bitnami-hosting.pem bitnami@deployd.bitnamiapp.com
+sudo ssh -N -L 8888:127.0.0.1:80 -i ~/.ssh/bitnami-hosting.pem <a>bitnami@deployd.bitnamiapp.com</a>
+
 acceder a las bases de datos
 http://127.0.0.1:8888/rockmongo/
 http://127.0.0.1:8888/phpmyadmin/
@@ -12,7 +13,8 @@ $ sudo ssh -i ~/.ssh/millave.pem bitnami@254.254.254.254
 Ahora estamos en el terminal que comunica con nuestro servidor
 $ cd   
 $ pwd          #debemos estar en /home/bitnami
-$ sudo nano creaweb.sh
+$ sudo nano 
+<h2>creaweb.sh</h2>
 # Pegamos todos el script del cuadro de abajo
 # en la 6 linea por el final -> mysql -u root -p********* << EOF, sustituimos los asteriscos por nuestro password.
 # el password lo tenemos en la consola de bitnami Server > properties > application credentials
